@@ -33,9 +33,9 @@ topic_v2:
     internal-label: Implementation
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 16bb25a40209343edaeddb9948a58d921d3defe3
+source-git-commit: a002a5c6926cd8583dff84195f406c8f53d65a7f
 workflow-type: tm+mt
-source-wordcount: '4354'
+source-wordcount: '4390'
 ht-degree: 93%
 ---
 # Versiones de componentes principales {#core-components-versions}
@@ -54,6 +54,7 @@ La siguiente tabla, cuyo contenido está [disponible en GitHub con detalles de v
 
 | Versión | Descripción | AEM 6.4 | AEM 6.5 | AEM 6.5 LTS | AEM as a Cloud Service | Java | Fecha de la versión |
 |---|---|---|---|---|---|---|---|
+| [2.34.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.34.0) | Esta versión aborda una serie de mejoras y actualizaciones en el capó | - | 6.5.21.0+ | 6.5 LTS GA | Continua | 8, 11, 17, 21 | 30 de noviembre de 2026 |
 | [2.33.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.33.0) | Esta versión incorpora una serie de mejoras para los componentes relacionados con fragmentos de contenido e incluye la versión 2 del [componente Búsqueda por IA de contenido.](/help/components/ai-search.md) | - | 6.5.21.0+ | 6.5 LTS GA | Continua | 8, 11, 17, 21 | 5 de octubre de 2026 |
 | [2.32.8](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.8) | Esta versión habilita [Componente de Búsqueda por IA de contenido](/help/components/ai-search.md) en AMS. | - | 6.5.21.0+ | 6.5 LTS GA | Continua | 8, 11, 17, 21 | 8 de septiembre de 2026 |
 | [2.32.6](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.6) | Esta versión soluciona un error. | - | 6.5.21.0+ | 6.5 LTS GA | Continua | 8, 11, 17, 21 | 10 de agosto de 2026 |
